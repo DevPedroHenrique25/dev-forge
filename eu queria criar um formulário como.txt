@@ -1,3 +1,0 @@
-eu queria criar um formulário como um componente por que meu site vai ter um painel de controle, 
-eu queria fazer uma validação para que se o id ou a url for painel, os campos do formulário irão mudar, 
-e se for formulário de contato terá outros, exemplo painel: usuário e login, formulário de contato, nome, email e número

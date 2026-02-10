@@ -1,18 +1,65 @@
-# React + Vite
+# Meu Projeto React 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Swiper](https://img.shields.io/badge/Swiper-007aff?style=for-the-badge&logo=swiper&logoColor=white)
+![AOS](https://img.shields.io/badge/AOS-FF6F61?style=for-the-badge)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 
-Currently, two official plugins are available:
+> Projeto front-end desenvolvido com **React.js** e **Vite**, criando uma interface moderna, interativa e responsiva.  
+> Funcionalidades incluem sliders/carrosséis com **Swiper**, animações ao scroll com **AOS.js**, roteamento com **React Router**, e gerenciamento de estado com **hooks React** (`useState` e `useEffect`).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🖼️ Captura da Página
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+![Página Principal](src/assets/repositorio.png)  
+Veja o projeto online no Vercel: (https://dev-forge-opal.vercel.app/)
 
-Note: This will impact Vite dev & build performances.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🔧 Tecnologias Usadas
+
+- **React.js** – Biblioteca para criar interfaces.  
+- **Vite** – Build tool rápida e moderna.  
+- **Swiper** – Sliders e carrosséis responsivos.  
+- **AOS.js** – Animações ao scroll.  
+- **React Router** – Navegação entre páginas.  
+- **Hooks do React**: `useState` e `useEffect`.  
+- **CSS** – Estilização e layout.
+
+---
+
+## 💻 Como Rodar Localmente
+
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/SEU_USUARIO/NOME_DO_REPO.git
+Entre na pasta do projeto:
+
+cd meu-projeto-react
+Instale as dependências:
+
+npm install
+Rode o projeto:
+
+npm run dev
+Abra no navegador:
+
+http://localhost:5173
+⚡ Funcionalidades Principais
+Sliders/carrosséis interativos com Swiper
+
+Animações ao scroll usando AOS.js
+
+Navegação entre páginas com React Router
+
+Gerenciamento de estado com useState
+
+Efeitos colaterais e ciclo de vida com useEffect
+
+📝 Licença
+Projeto open-source. Sinta-se à vontade para usar, modificar e estudar o código.
+

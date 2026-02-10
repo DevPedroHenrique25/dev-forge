@@ -141,6 +141,8 @@ box-shadow: 2px 19px 14px -1px rgba(226,162,240,0.22);
 .container-portifolio{
     display: flex;
     width: 100%;
+    padding: 0 1.5%;
+    gap: 20px;
 }
 
 .quebra{
@@ -666,7 +668,10 @@ svg.amare{
 }
 
 @media (max-width: 1010px){
-    
+    .modal > form{
+
+    height: 100vh;
+}
       
 }
 
@@ -686,6 +691,7 @@ svg.amare{
 .modal > form{
     padding: 30px;
     border-radius: 15px;
+
 }
 
 .modal > form h2{
@@ -757,13 +763,18 @@ svg.amare{
 
 .clear{clear: both;}
 .container-blog{
-    width: 100%;
-    padding: 0 2%;
+    padding-bottom: 600px;
+    padding-left: 1%;
+    padding-right: 1%;
 }
 
 .conteudo-blog{
     float: left;
     width: 68%;
+}
+
+section.blog{
+    margin-bottom: 400px;
 }
 
 
@@ -969,7 +980,7 @@ div.categorias-form input[type=email]{
     border-radius: 10px;
 }
 
-div.categorias-form input[type=submit]{
+div.categorias-form button[type=submit]{
     width: 100%;
     margin: 3% 0;   
     height: 60px;
@@ -984,7 +995,7 @@ div.categorias-form input[type=submit]{
     transition: 0.35s ease-in-out;
 }
 
-div.categorias-form input[type=submit]:hover{
+div.categorias-form button[type=submit]:hover{
     background-color: #054bad;
 }
 
@@ -1021,11 +1032,6 @@ div.categorias-form input[type=submit]:hover{
 /* MOBILE */
 /* ========================= */
 @media screen and (max-width:768px){
-
-    section.blog{
-        padding: 90% 0;
-    }
-
     .conteudo-blog{
         width:100%;
         float:none;
@@ -1350,9 +1356,6 @@ section.sobre .content-img > h2{
 
 @media screen and (max-width:768px){
 
-section.sobre{
-    padding:15px;
-}
 
 section.sobre .content-img > h2{
     font-size:35px;

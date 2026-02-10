@@ -7,6 +7,11 @@ import blockchain from './images/blockchain.jpg'
 import ciberseguranca from './images/ciberseguranca.jpg'
 
 export default function Noticias() {
+
+function cancelarEnvio(e) {
+  e.preventDefault();
+  console.log("Formulário interceptado com sucesso 🚀");
+}
   return (
     <div style={{padding: "50px 0",background: "linear-gradient(180deg, #01061f, #0d0d1a)"}}> 
         <section className='blog'>
@@ -116,11 +121,11 @@ export default function Noticias() {
                     </div>
 
                     <div className='categorias-form'>
-                      <form>
+                      <form onSubmit={cancelarEnvio}>
                         <h2>DevForge News</h2>
                         <p>Receba as últimas novidades tech diretamente na sua caixa de entrada.</p>
-                        <input type='email' placeholder='Seu melhor e-mail'/>
-                        <input type='submit' name='acao' value="Inscrever-se"/>
+                        <input type="email" placeholder="Seu melhor e-mail" />
+                        <button type="submit">Inscrever-se</button>
                       </form>
                     </div>
               </div>
